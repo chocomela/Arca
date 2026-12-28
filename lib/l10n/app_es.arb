@@ -1,0 +1,2228 @@
+{
+  "@@locale": "es",
+  "appTitle": "Finanzas",
+  "@appTitle": {
+    "description": "Nombre de la aplicación."
+  },
+  "commonSave": "Guardar",
+  "commonCancel": "Cancelar",
+  "commonDelete": "Eliminar",
+  "commonEdit": "Editar",
+  "commonClose": "Cerrar",
+  "commonSearch": "Buscar",
+  "commonClearSearch": "Limpiar búsqueda",
+  "commonAdd": "Agregar",
+  "commonConfirm": "Confirmar",
+  "commonRetry": "Reintentar",
+  "commonLoading": "Cargando...",
+  "commonSaving": "Guardando...",
+  "commonYes": "Sí",
+  "commonNo": "No",
+  "commonOk": "Aceptar",
+  "commonBack": "Volver",
+  "commonNext": "Siguiente",
+  "commonContinue": "Continuar",
+  "commonOptional": "Opcional",
+  "commonActions": "Acciones",
+  "commonStatus": "Estado",
+  "commonDate": "Fecha",
+  "commonAmount": "Monto",
+  "commonNotes": "Notas",
+  "commonDescription": "Descripción",
+  "commonName": "Nombre",
+  "commonTotal": "Total",
+  "commonError": "Error",
+  "commonNoResults": "Sin resultados",
+  "commonSelectDate": "Seleccionar fecha",
+  "commonChange": "Cambiar",
+  "commonRemove": "Quitar",
+  "charts_title": "Gráficas",
+  "charts_shareTooltip": "Compartir resumen en Excel",
+  "charts_refreshTooltip": "Actualizar",
+  "charts_shareSubject": "Resumen financiero",
+  "charts_shareText": "Resumen de finanzas en Excel ({fileName})",
+  "@charts_shareText": {
+    "placeholders": {
+      "fileName": {
+        "type": "String"
+      }
+    }
+  },
+  "charts_shareError": "No se pudo compartir el resumen en Excel.",
+  "charts_sectionThisMonth": "Este mes",
+  "charts_sectionLastSixMonths": "Últimos 6 meses",
+  "charts_expensesByCategory": "Gastos por categoría",
+  "charts_fixedVariableAnt": "Fijos, variables y hormiga",
+  "charts_antExpensesByCategory": "Gastos hormiga por categoría",
+  "charts_incomeVsExpenses": "Ingresos vs. gastos",
+  "charts_monthlyBalance": "Balance mensual",
+  "charts_projectionSummary": "Vas gastando {spent}. Proyección fin de mes: {projected}",
+  "@charts_projectionSummary": {
+    "placeholders": {
+      "spent": {
+        "type": "String"
+      },
+      "projected": {
+        "type": "String"
+      }
+    }
+  },
+  "charts_noMovementsLastSixMonths": "Sin movimientos en los últimos 6 meses",
+  "charts_noExpensesThisMonth": "Sin gastos este mes",
+  "charts_noAntExpensesThisMonth": "Sin gastos hormiga este mes",
+  "charts_surplus": "Superávit",
+  "charts_deficit": "Déficit",
+  "charts_income": "Ingresos",
+  "charts_expenses": "Gastos",
+  "charts_fixed": "Fijos",
+  "charts_variable": "Variables",
+  "charts_ant": "Hormiga",
+  "charts_netTooltip": "{month}\nNeto: {amount}",
+  "@charts_netTooltip": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "charts_incomeTooltip": "{month}\nIngresos: {amount}",
+  "@charts_incomeTooltip": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "charts_expenseTooltip": "{month}\nGastos: {amount}",
+  "@charts_expenseTooltip": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "charts_barTooltip": "{label}: {amount} ({percent}% del total)",
+  "@charts_barTooltip": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "charts_noPreviousMonthData": "Sin datos del mes pasado",
+  "charts_comparisonIncrease": "▲ +{percent}% vs mes pasado",
+  "@charts_comparisonIncrease": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "charts_comparisonDecrease": "▼ {percent}% vs mes pasado",
+  "@charts_comparisonDecrease": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "charts_comparisonEqual": "= igual que mes pasado",
+  "charts_others": "Otras",
+  "lan_sendTitle": "Enviar por LAN",
+  "lan_receiveTitle": "Recibir por LAN",
+  "lan_sendIntro": "Abre \"Recibir por LAN\" en el otro dispositivo y escanea su código QR, o escribe sus datos manualmente.",
+  "lan_scanQr": "Escanear QR",
+  "lan_connectionDetails": "Datos de conexión",
+  "lan_ipAddress": "Dirección IP",
+  "lan_port": "Puerto",
+  "lan_code": "Código",
+  "lan_sending": "Enviando...",
+  "lan_sendButton": "Enviar",
+  "lan_sendComplete": "Envío completado",
+  "lan_importSummary": "{inserted} nuevas, {updated} actualizadas, {skipped} saltadas.",
+  "@lan_importSummary": {
+    "placeholders": {
+      "inserted": {
+        "type": "int"
+      },
+      "updated": {
+        "type": "int"
+      },
+      "skipped": {
+        "type": "int"
+      }
+    }
+  },
+  "lan_qrRead": "Código QR leído. Revisa los datos y pulsa Enviar.",
+  "lan_invalidQr": "QR inválido",
+  "lan_cameraUnavailable": "No se pudo usar la cámara. Puedes escribir los datos manualmente.",
+  "lan_pointCamera": "Apunta la cámara al código QR del receptor",
+  "lan_receiveComplete": "Recepción completada",
+  "lan_warnings": "Avisos",
+  "lan_done": "Listo",
+  "lan_startingServer": "Iniciando recepción...",
+  "lan_scanThisCode": "Escanea este código desde el otro dispositivo",
+  "lan_ipPort": "IP: {host} · Puerto: {port}",
+  "@lan_ipPort": {
+    "placeholders": {
+      "host": {
+        "type": "String"
+      },
+      "port": {
+        "type": "int"
+      }
+    }
+  },
+  "lan_codeValue": "Código: {token}",
+  "@lan_codeValue": {
+    "placeholders": {
+      "token": {
+        "type": "String"
+      }
+    }
+  },
+  "lan_orEnterManually": "También puedes escribir estos datos manualmente en el otro dispositivo.",
+  "lan_receivingData": "Recibiendo datos y fusionándolos...",
+  "lan_waitingConnection": "Esperando conexión...",
+  "reports_title": "Reportes de negocio",
+  "reports_from": "Desde: {date}",
+  "@reports_from": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "reports_to": "Hasta: {date}",
+  "@reports_to": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "reports_monthlyProfit": "Utilidad mensual",
+  "reports_monthlyProfitSubtitle": "Basado en compras y ventas del mes",
+  "reports_topProductsByRevenue": "Top productos por ingreso",
+  "reports_units": "{quantity} uds",
+  "@reports_units": {
+    "placeholders": {
+      "quantity": {
+        "type": "int"
+      }
+    }
+  },
+  "reports_topProductsByQuantity": "Top productos por cantidad",
+  "reports_marginByProduct": "Margen por producto",
+  "reports_topCustomers": "Clientes top",
+  "reports_slowMovers": "Productos sin movimiento",
+  "reports_slowMoversSubtitle": "Sin ventas en 30 días",
+  "reports_noData": "Sin datos",
+  "reports_sales": "Ventas",
+  "reports_purchases": "Compras",
+  "reports_profit": "Ganancia",
+  "reports_monthSummary": "Ventas: {sales} · Compras: {purchases} · Ganancia: {profit}",
+  "@reports_monthSummary": {
+    "placeholders": {
+      "sales": {
+        "type": "String"
+      },
+      "purchases": {
+        "type": "String"
+      },
+      "profit": {
+        "type": "String"
+      }
+    }
+  },
+  "reports_priceCost": "Precio: {price} · Costo: {cost}",
+  "@reports_priceCost": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      },
+      "cost": {
+        "type": "String"
+      }
+    }
+  },
+  "reports_soldEstimatedMargin": "vendidos {quantity} · margen estimado {margin}",
+  "@reports_soldEstimatedMargin": {
+    "placeholders": {
+      "quantity": {
+        "type": "int"
+      },
+      "margin": {
+        "type": "String"
+      }
+    }
+  },
+  "reports_customerStats": "{count, plural, =0{0 órdenes} =1{1 orden} other{{count} órdenes}} · {revenue}",
+  "@reports_customerStats": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "revenue": {
+        "type": "String"
+      }
+    }
+  },
+  "reports_stockNoSales": "Stock: {stock} {unit} · sin ventas en 30 días",
+  "@reports_stockNoSales": {
+    "placeholders": {
+      "stock": {
+        "type": "int"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "profile_unlockTitle": "Desbloquear \"{name}\"",
+  "@profile_unlockTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "profile_lockoutMessage": "Perfil bloqueado temporalmente. Espera {seconds} s o usa tu código de recuperación.",
+  "@profile_lockoutMessage": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "profile_recoveryCodeLabel": "Código de recuperación",
+  "profile_pinLabel4Or6": "PIN (4 o 6 dígitos)",
+  "profile_useBiometric": "Usar biometría",
+  "profile_backToPin": "Volver al PIN",
+  "profile_useRecoveryCode": "Usar código de recuperación",
+  "profile_unlockButton": "Desbloquear",
+  "profile_unlockFailed": "No se pudo desbloquear el perfil. Inténtalo de nuevo.",
+  "profile_unlockBiometricFailed": "No se pudo desbloquear con biometría.",
+  "profile_pickerTitle": "Selecciona un perfil",
+  "profile_lockedWait": "Bloqueado · espera {countdown}",
+  "@profile_lockedWait": {
+    "placeholders": {
+      "countdown": {
+        "type": "String"
+      }
+    }
+  },
+  "profile_lastUsed": "Último uso: {date}",
+  "@profile_lastUsed": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "profile_noRecentUse": "Sin uso reciente",
+  "profile_maxProfilesReached": "Límite de {count} perfiles alcanzado.",
+  "@profile_maxProfilesReached": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "profile_newProfile": "Nuevo perfil",
+  "profile_createFailed": "No se pudo crear el perfil. Inténtalo de nuevo.",
+  "profile_recoveryCodeCopied": "Código de recuperación copiado al portapapeles.",
+  "profile_setupSubtitle": "Configura un nombre y un PIN para proteger tus datos financieros.",
+  "profile_profileType": "Tipo de perfil",
+  "profile_typePersonal": "Personal",
+  "profile_typeBusiness": "Empresa",
+  "profile_businessName": "Nombre comercial",
+  "profile_businessFeatures": "Podrás gestionar productos, stock, ventas y compras",
+  "profile_profileNameLabel": "Nombre del perfil",
+  "profile_profileNameHint": "Ej. Personal",
+  "profile_nameRequired": "Ingresa un nombre para el perfil.",
+  "profile_nameTooLong": "Máximo 40 caracteres.",
+  "profile_pinLengthLabel": "Longitud del PIN",
+  "profile_pinDigits": "{count} dígitos",
+  "@profile_pinDigits": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "profile_pinFieldLabel": "PIN ({count} dígitos)",
+  "@profile_pinFieldLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "profile_pinLengthError": "El PIN debe tener {count} dígitos.",
+  "@profile_pinLengthError": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "profile_confirmPin": "Confirmar PIN",
+  "profile_pinMismatch": "Los PIN no coinciden.",
+  "profile_creatingProfile": "Creando perfil...",
+  "profile_createProfileButton": "Crear perfil",
+  "profile_saveRecoveryCodeTitle": "Guarda tu código de recuperación",
+  "profile_recoveryCodeWarning": "Este código se muestra una sola vez al crear el perfil. Si olvidas tu PIN, será la única forma de recuperar tus datos.",
+  "profile_copyButton": "Copiar",
+  "profile_recoveryCodeConfirmed": "Lo copié y lo guardé en un lugar seguro",
+  "profile_welcomeTitle": "Bienvenido a Arca",
+  "profile_firstProfileSubtitle": "Crea tu primer perfil para proteger tus finanzas en este dispositivo.",
+  "txTitle": "Movimientos",
+  "txLoadMore": "Cargar más",
+  "txSearchHint": "Buscar por descripción o nota...",
+  "txMultipleSelection": "Selección múltiple",
+  "txNewTransaction": "Nuevo movimiento",
+  "txCancelSelection": "Cancelar selección",
+  "txSelectAll": "Seleccionar todos",
+  "txDeleteSelected": "Eliminar seleccionados",
+  "txSelectedCount": "{count, plural, =1{1 seleccionado} other{{count} seleccionados}}",
+  "@txSelectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "txSelectMultiple": "Seleccionar varios",
+  "txDelete": "Eliminar",
+  "txUndo": "Deshacer",
+  "txAccount": "Cuenta",
+  "txAccountBankLabel": "Cuenta / Banco *",
+  "txDeletedAccount": "Cuenta eliminada",
+  "txIncome": "Ingreso",
+  "txExpense": "Gasto",
+  "txIncomePlural": "Ingresos",
+  "txExpensesPlural": "Gastos",
+  "txAntBadge": "Hormiga",
+  "txAntPlural": "Hormigas",
+  "txAntExpense": "Gasto hormiga",
+  "txAntExpenseSubtitle": "Pequeños gastos diarios que se acumulan",
+  "txType": "Tipo",
+  "txCategory": "Categoría",
+  "txClassification": "Clasificación",
+  "txNoCategory": "Sin categoría",
+  "txFilterByType": "Filtrar por tipo",
+  "txFilterByAccount": "Filtrar por cuenta",
+  "txFilterByCategory": "Filtrar por categoría",
+  "txFilterByDate": "Filtrar por fecha",
+  "txFilterAll": "Todos",
+  "txFilterExpensesOnly": "Solo gastos",
+  "txFilterIncomeOnly": "Solo ingresos",
+  "txFilterAntExpensesOnly": "Solo gastos hormiga",
+  "txFilterAllAccounts": "Todas las cuentas",
+  "txFilterAllCategories": "Todas las categorías",
+  "txAnyDate": "Cualquier fecha",
+  "txThisMonth": "Este mes",
+  "txLast7Days": "Últimos 7 días",
+  "txCustomRange": "Elegir rango personalizado...",
+  "txClearFilters": "Limpiar",
+  "txEmptyFiltered": "No hay movimientos que coincidan con los filtros",
+  "txEmptyFilteredHint": "Prueba cambiando la búsqueda o los filtros.",
+  "txEmpty": "Aún no hay movimientos registrados",
+  "txEmptyHint": "Usa el botón + para registrar tu primer movimiento.",
+  "txNewIncome": "Nuevo ingreso",
+  "txNewExpense": "Nuevo gasto",
+  "txQuickIncome": "Ingreso rápido",
+  "txQuickExpense": "Gasto rápido",
+  "txIncomeSaved": "Ingreso registrado.",
+  "txExpenseSaved": "Gasto registrado.",
+  "txDuplicate": "Duplicar",
+  "txDuplicated": "Movimiento duplicado.",
+  "txDeletedCount": "{count, plural, =1{Movimiento eliminado.} other{{count} movimientos eliminados.}}",
+  "@txDeletedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "txErrorNoAccount": "Debes seleccionar o crear una cuenta antes de guardar.",
+  "txErrorInvalidAmount": "Ingresa un monto válido mayor que cero.",
+  "txErrorEnterAmount": "Ingresa un monto.",
+  "txErrorInvalidExpression": "Expresión matemática inválida.",
+  "txErrorNegativeAmount": "El monto no puede ser negativo.",
+  "txErrorAmountPositive": "El monto debe ser mayor que cero.",
+  "txSaveFailed": "No se pudo guardar el movimiento. Inténtalo de nuevo.",
+  "txSelectAccount": "Selecciona una cuenta.",
+  "txNoActiveAccounts": "No hay cuentas activas. Crea una cuenta en Ajustes para registrar movimientos.",
+  "txCategoryOptional": "Categoría (opcional)",
+  "txDescriptionHint": "Ej. Almuerzo, café, pago de luz...",
+  "txNote": "Nota",
+  "txNoteOptional": "Nota (opcional)",
+  "txSaveAsTemplate": "Guardar como plantilla",
+  "txSaveAsTemplateSubtitle": "Reutiliza este movimiento con un toque",
+  "txTemplateNameOptional": "Nombre de la plantilla (opcional)",
+  "txTemplateNameHint": "Si lo dejas vacío se usará la descripción",
+  "txSaveTransaction": "Guardar movimiento",
+  "txQuickTemplates": "Plantillas rápidas",
+  "txAmountHint": "0.00 o 12*3",
+  "txCompleteOperation": "Completa la operación (ej. 12*3)",
+  "txCalculateResult": "Calcular resultado",
+  "txDismissAlert": "Descartar alerta",
+  "products_activate": "Activar",
+  "products_activated": "Producto activado.",
+  "products_active": "Activo",
+  "products_activeSubtitle": "Los productos inactivos no se ofrecen",
+  "products_adjustAction": "Ajustar",
+  "products_adjustIn": "Ajuste (+)",
+  "products_adjustOut": "Ajuste (-)",
+  "products_allProducts": "Todos los productos",
+  "products_barcode": "Código de barras",
+  "products_category": "Categoría",
+  "products_clearFilters": "Limpiar filtros",
+  "products_codeValue": "Cód: {value}",
+  "@products_codeValue": {
+    "placeholders": {
+      "value": {
+        "type": "Object"
+      }
+    }
+  },
+  "products_cost": "Costo",
+  "products_costValue": "Costo {amount}",
+  "@products_costValue": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "products_currentStockValue": "Stock actual: {stock} {unit}",
+  "@products_currentStockValue": {
+    "placeholders": {
+      "stock": {
+        "type": "Object"
+      },
+      "unit": {
+        "type": "Object"
+      }
+    }
+  },
+  "products_deactivate": "Desactivar",
+  "products_deactivated": "Producto desactivado.",
+  "products_delete": "Borrar",
+  "products_deleteConfirm": "¿Borrar \"{name}\"? Los movimientos de inventario se conservarán.",
+  "@products_deleteConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "products_deleteTitle": "Borrar producto",
+  "products_deleted": "Producto borrado.",
+  "products_detailTitle": "Producto",
+  "products_details": "Datos del producto",
+  "products_editTitle": "Editar producto",
+  "products_emptySubtitle": "Toca \"Nuevo producto\" para agregar el primero.",
+  "products_emptyTitle": "Aún no hay productos",
+  "products_errCostPriceNonNegative": "El costo y el precio deben ser mayores o iguales a 0.",
+  "products_errInvalidExpression": "Expresión inválida.",
+  "products_errMinStockNegative": "El stock mínimo no puede ser negativo.",
+  "products_errNameRequired": "Ingresa un nombre para el producto.",
+  "products_errNonNegative": "No puede ser negativo.",
+  "products_errReviewCostPrice": "Revisa el costo y el precio de venta.",
+  "products_errSaveFailed": "No se pudo guardar el producto.",
+  "products_filterByProduct": "Filtrar por producto",
+  "products_from": "Desde",
+  "products_fromDate": "Desde: {date}",
+  "@products_fromDate": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "products_inactive": "Inactivo",
+  "products_lowStockBadge": "Bajo stock",
+  "products_lowStockOnly": "Solo bajo stock",
+  "products_minStock": "Stock mínimo",
+  "products_minStockValue": "Stock mínimo: {stock} {unit}",
+  "@products_minStockValue": {
+    "placeholders": {
+      "stock": {
+        "type": "Object"
+      },
+      "unit": {
+        "type": "Object"
+      }
+    }
+  },
+  "products_movementIn": "Entrada",
+  "products_movementInQty": "Entrada · +{quantity}",
+  "@products_movementInQty": {
+    "placeholders": {
+      "quantity": {
+        "type": "Object"
+      }
+    }
+  },
+  "products_movementOut": "Salida",
+  "products_movementOutQty": "Salida · -{quantity}",
+  "@products_movementOutQty": {
+    "placeholders": {
+      "quantity": {
+        "type": "Object"
+      }
+    }
+  },
+  "products_movementsLoadError": "No se pudieron cargar los movimientos.",
+  "products_new": "Nuevo producto",
+  "products_noMovements": "Sin movimientos de inventario",
+  "products_noMovementsFiltered": "Prueba con otros filtros.",
+  "products_noMovementsHint": "Registra una entrada o salida desde un producto.",
+  "products_noMovementsRecorded": "Sin movimientos registrados",
+  "products_noResultsSubtitle": "Prueba con otro término o quita los filtros.",
+  "products_notFound": "Producto no encontrado.",
+  "products_recentMovements": "Últimos movimientos",
+  "products_salePrice": "Precio venta",
+  "products_salePriceLabel": "Precio de venta",
+  "products_searchHint": "Nombre, SKU o código de barras",
+  "products_searchLabel": "Buscar producto",
+  "products_skuValue": "SKU: {sku}",
+  "@products_skuValue": {
+    "placeholders": {
+      "sku": {
+        "type": "Object"
+      }
+    }
+  },
+  "products_stockLabel": "Stock: {stock} {unit}",
+  "@products_stockLabel": {
+    "placeholders": {
+      "stock": {
+        "type": "Object"
+      },
+      "unit": {
+        "type": "Object"
+      }
+    }
+  },
+  "products_stockSummary": "Stock {stock} {unit}",
+  "@products_stockSummary": {
+    "placeholders": {
+      "stock": {
+        "type": "Object"
+      },
+      "unit": {
+        "type": "Object"
+      }
+    }
+  },
+  "products_tabMovements": "Movimientos",
+  "products_tabProducts": "Productos",
+  "products_title": "Almacén",
+  "products_to": "Hasta",
+  "products_toDate": "Hasta: {date}",
+  "@products_toDate": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "products_uncategorized": "Sin categoría",
+  "products_unit": "Unidad",
+  "products_unitBox": "Caja",
+  "products_unitKg": "Kilogramo (kg)",
+  "products_unitL": "Litro (l)",
+  "products_unitUnit": "Unidad",
+  "products_viewAll": "Ver todo",
+  "purchases_addProduct": "Agregar producto",
+  "purchases_bank": "Banco",
+  "purchases_clearDates": "Limpiar fechas",
+  "purchases_created": "Compra creada",
+  "purchases_dateWithValue": "Fecha: {date}",
+  "@purchases_dateWithValue": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "purchases_deleteAction": "Borrar",
+  "purchases_deleteFailed": "No se pudo borrar la compra.",
+  "purchases_deleteMessage": "¿Borrar esta compra? El stock de los productos bajará y se eliminará el gasto asociado.",
+  "purchases_deleteTitle": "Borrar compra",
+  "purchases_deleted": "Compra borrada.",
+  "purchases_detailTitle": "Detalle de compra",
+  "purchases_emptyFilteredSubtitle": "Prueba con otro estado o rango de fechas.",
+  "purchases_emptyFilteredTitle": "Sin compras para este filtro",
+  "purchases_emptySubtitle": "Toca \"Nueva compra\" para registrar la primera.",
+  "purchases_emptyTitle": "Aún no hay compras",
+  "purchases_errorAddProduct": "Agrega al menos un producto a la compra.",
+  "purchases_errorInvalidTax": "El impuesto no es válido.",
+  "purchases_errorLocked": "Debes desbloquear un perfil para ver la compra.",
+  "purchases_errorNegativeCost": "El costo no puede ser negativo.",
+  "purchases_errorQuantity": "La cantidad de cada línea debe ser mayor que cero.",
+  "purchases_errorSelectBank": "Selecciona un banco.",
+  "purchases_errorSelectProduct": "Selecciona un producto en cada línea de la compra.",
+  "purchases_errorUnitCost": "Ingresa un costo unitario válido.",
+  "purchases_filterAll": "Todas",
+  "purchases_filterPaid": "Pagadas",
+  "purchases_filterUnpaid": "Pendientes de pago",
+  "purchases_from": "Desde",
+  "purchases_fromWithDate": "Desde: {date}",
+  "@purchases_fromWithDate": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "purchases_loadFailed": "No se pudo cargar la compra.",
+  "purchases_markPaid": "Marcar pagada",
+  "purchases_markUnpaid": "Marcar pendiente",
+  "purchases_markedPaid": "Compra marcada como pagada.",
+  "purchases_markedUnpaid": "Compra marcada como pendiente de pago.",
+  "purchases_new": "Nueva compra",
+  "purchases_noSupplier": "Sin proveedor",
+  "purchases_notFound": "La compra seleccionada no existe.",
+  "purchases_paidDate": "Fecha pago",
+  "purchases_product": "Producto",
+  "purchases_productNumbered": "Producto {number}",
+  "@purchases_productNumbered": {
+    "placeholders": {
+      "number": {
+        "type": "Object"
+      }
+    }
+  },
+  "purchases_products": "Productos",
+  "purchases_quantity": "Cantidad",
+  "purchases_removeLine": "Quitar línea",
+  "purchases_saveFailed": "No se pudo guardar la compra.",
+  "purchases_selectBank": "Selecciona un banco",
+  "purchases_statusPaid": "Pagada",
+  "purchases_statusPending": "Pendiente",
+  "purchases_stockPreview": "Stock actual: {current} {unit} · después: {current}+{qty} = {after} {unit}",
+  "@purchases_stockPreview": {
+    "placeholders": {
+      "current": {
+        "type": "Object"
+      },
+      "unit": {
+        "type": "Object"
+      },
+      "qty": {
+        "type": "Object"
+      },
+      "after": {
+        "type": "Object"
+      }
+    }
+  },
+  "purchases_subtotal": "Subtotal",
+  "purchases_supplier": "Proveedor",
+  "purchases_tax": "Impuesto",
+  "purchases_title": "Compras",
+  "purchases_to": "Hasta",
+  "purchases_toWithDate": "Hasta: {date}",
+  "@purchases_toWithDate": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "purchases_undo": "Deshacer",
+  "purchases_unitCost": "Costo unitario",
+  "purchases_viewDetail": "Ver detalle",
+  "suppliers_activate": "Activar",
+  "suppliers_activated": "Proveedor activado.",
+  "suppliers_active": "Activo",
+  "suppliers_deactivate": "Desactivar",
+  "suppliers_deactivated": "Proveedor desactivado.",
+  "suppliers_deleteAction": "Borrar",
+  "suppliers_deleteMessage": "¿Borrar a \"{name}\"?",
+  "@suppliers_deleteMessage": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "suppliers_deleteTitle": "Borrar proveedor",
+  "suppliers_deleted": "Proveedor borrado.",
+  "suppliers_editTitle": "Editar proveedor",
+  "suppliers_email": "Email",
+  "suppliers_emptySearchSubtitle": "Prueba con otro término de búsqueda.",
+  "suppliers_emptySubtitle": "Toca \"Nuevo proveedor\" para agregar el primero.",
+  "suppliers_emptyTitle": "Aún no hay proveedores",
+  "suppliers_errorEmail": "Ingresa un email válido.",
+  "suppliers_errorName": "Ingresa un nombre para el proveedor.",
+  "suppliers_inactive": "Inactivo",
+  "suppliers_new": "Nuevo proveedor",
+  "suppliers_phone": "Teléfono",
+  "suppliers_saveFailed": "No se pudo guardar el proveedor.",
+  "suppliers_searchHint": "Nombre, teléfono o email",
+  "suppliers_searchLabel": "Buscar proveedor",
+  "suppliers_title": "Proveedores",
+  "sales_addProduct": "Agregar producto",
+  "sales_bank": "Banco",
+  "sales_clearDates": "Limpiar fechas",
+  "sales_created": "Venta creada",
+  "sales_customer": "Cliente",
+  "sales_dateLabel": "Fecha: {date}",
+  "@sales_dateLabel": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "sales_deleteConfirm": "¿Borrar esta venta? Se restaurará el stock de los productos y se eliminará el ingreso asociado.",
+  "sales_deleteSale": "Borrar venta",
+  "sales_deleted": "Venta borrada.",
+  "sales_emptyFilterSubtitle": "Prueba con otro estado o rango de fechas.",
+  "sales_emptyFilterTitle": "Sin ventas para este filtro",
+  "sales_emptySubtitle": "Toca \"Nueva venta\" para registrar la primera.",
+  "sales_emptyTitle": "Aún no hay ventas",
+  "sales_errorAddProduct": "Agrega al menos un producto a la venta.",
+  "sales_errorNegativePrice": "El precio no puede ser negativo.",
+  "sales_errorQuantity": "La cantidad de cada línea debe ser mayor que cero.",
+  "sales_errorSave": "No se pudo guardar la venta.",
+  "sales_errorSelectBank": "Selecciona un banco.",
+  "sales_errorSelectLineProduct": "Selecciona un producto en cada línea de la venta.",
+  "sales_errorTax": "El impuesto no es válido.",
+  "sales_errorUnitPrice": "Ingresa un precio unitario válido.",
+  "sales_filterAll": "Todas",
+  "sales_filterPaid": "Pagadas",
+  "sales_filterUnpaid": "Pendientes de cobro",
+  "sales_from": "Desde",
+  "sales_fromDate": "Desde: {date}",
+  "@sales_fromDate": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "sales_insufficientStock": "Stock insuficiente: hay {available}, pides {requested}",
+  "@sales_insufficientStock": {
+    "placeholders": {
+      "available": {
+        "type": "Object"
+      },
+      "requested": {
+        "type": "Object"
+      }
+    }
+  },
+  "sales_markPaid": "Marcar pagada",
+  "sales_markUnpaid": "Marcar pendiente",
+  "sales_markedPaid": "Venta marcada como pagada.",
+  "sales_markedUnpaid": "Venta marcada como pendiente de cobro.",
+  "sales_newSale": "Nueva venta",
+  "sales_noCustomer": "Sin cliente",
+  "sales_paymentDate": "Fecha pago",
+  "sales_product": "Producto",
+  "sales_productNumber": "Producto {number}",
+  "@sales_productNumber": {
+    "placeholders": {
+      "number": {
+        "type": "Object"
+      }
+    }
+  },
+  "sales_products": "Productos",
+  "sales_quantity": "Cantidad",
+  "sales_removeLine": "Quitar línea",
+  "sales_selectBank": "Selecciona un banco",
+  "sales_statusPaid": "Pagada",
+  "sales_statusPending": "Pendiente",
+  "sales_stockAvailable": "Stock disponible: {stock} {unit}",
+  "@sales_stockAvailable": {
+    "placeholders": {
+      "stock": {
+        "type": "Object"
+      },
+      "unit": {
+        "type": "Object"
+      }
+    }
+  },
+  "sales_subtotal": "Subtotal",
+  "sales_tax": "Impuesto",
+  "sales_title": "Ventas",
+  "sales_to": "Hasta",
+  "sales_toDate": "Hasta: {date}",
+  "@sales_toDate": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "sales_undo": "Deshacer",
+  "sales_unitPrice": "Precio unitario",
+  "sales_viewDetail": "Ver detalle",
+  "customers_newCustomer": "Nuevo cliente",
+  "savings_activate": "Activar",
+  "savings_clearDeadline": "Quitar fecha límite",
+  "savings_daysRemaining": "{days, plural, =0{Vence hoy} =1{Queda 1 día} other{Quedan {days} días}}",
+  "@savings_daysRemaining": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "savings_deactivate": "Desactivar",
+  "savings_deadlineLabel": "Fecha límite",
+  "savings_deadlineWithDate": "Fecha límite: {date}",
+  "@savings_deadlineWithDate": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "savings_deadlineWithDateStatus": "Fecha límite: {date} · {status}",
+  "@savings_deadlineWithDateStatus": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "status": {
+        "type": "Object"
+      }
+    }
+  },
+  "savings_deleteAction": "Borrar",
+  "savings_deleteGoalConfirm": "¿Borrar \"{name}\"? Sus aportes dejarán de mostrarse.",
+  "@savings_deleteGoalConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "savings_deleteGoalTitle": "Borrar meta de ahorro",
+  "savings_editGoalTitle": "Editar meta de ahorro",
+  "savings_emptySubtitle": "Toca \"Nueva meta\" para empezar a ahorrar para tus objetivos.",
+  "savings_emptyTitle": "Aún no tienes metas de ahorro",
+  "savings_goalActivated": "Meta activada.",
+  "savings_goalActiveStatus": "Meta activa",
+  "savings_goalCompleted": "Meta completada",
+  "savings_goalCounts": "{active, plural, =1{1 meta activa} other{{active} metas activas}} · {completed, plural, =1{1 completada} other{{completed} completadas}}",
+  "@savings_goalCounts": {
+    "placeholders": {
+      "active": {
+        "type": "int"
+      },
+      "completed": {
+        "type": "int"
+      }
+    }
+  },
+  "savings_goalDeactivated": "Meta desactivada.",
+  "savings_goalDeleted": "Meta de ahorro borrada.",
+  "savings_goalInactiveStatus": "Meta inactiva",
+  "savings_goalNameLabel": "Nombre de la meta",
+  "savings_goalNameRequired": "Ingresa un nombre para la meta.",
+  "savings_goalsTitle": "Metas de ahorro",
+  "savings_inactiveGoalsHint": "Las metas inactivas no se muestran en el resumen",
+  "savings_invalidTargetAmount": "Ingresa un monto objetivo válido.",
+  "savings_linkedAccountLabel": "Cuenta asociada",
+  "savings_newGoal": "Nueva meta",
+  "savings_newGoalTitle": "Nueva meta de ahorro",
+  "savings_noDeadline": "Sin fecha límite",
+  "savings_noLinkedAccount": "Sin cuenta asociada",
+  "savings_pickDate": "Elegir fecha",
+  "savings_progressOfTarget": "{saved} de {target}",
+  "@savings_progressOfTarget": {
+    "placeholders": {
+      "saved": {
+        "type": "Object"
+      },
+      "target": {
+        "type": "Object"
+      }
+    }
+  },
+  "savings_remainingAmount": "Falta {amount}",
+  "@savings_remainingAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "savings_saveError": "No se pudo guardar la meta de ahorro.",
+  "savings_statusCompleted": "Completada",
+  "savings_statusInactive": "Inactiva",
+  "savings_statusOverdue": "Vencida",
+  "savings_targetAmountLabel": "Monto objetivo",
+  "savings_totalSavings": "Ahorro total",
+  "scheduled_activate": "Activar",
+  "scheduled_activated": "Programado activado.",
+  "scheduled_active": "Activo",
+  "scheduled_activeHelper": "Los programados inactivos no aparecen como pendientes",
+  "scheduled_activeInstallments": "Cuotas activas",
+  "scheduled_amountPerInstallment": "Monto por cuota",
+  "scheduled_bankLabel": "Banco",
+  "scheduled_bankLabelInactive": "{bank} (inactiva)",
+  "@scheduled_bankLabelInactive": {
+    "placeholders": {
+      "bank": {
+        "type": "Object"
+      }
+    }
+  },
+  "scheduled_cardLast4Hint": "Opcional, ej. 1234",
+  "scheduled_cardLast4Label": "Últimos 4 del plástico",
+  "scheduled_categoryLabel": "Categoría",
+  "scheduled_completed": "Completada",
+  "scheduled_created": "Programado creado.",
+  "scheduled_day": "Día {day}",
+  "@scheduled_day": {
+    "placeholders": {
+      "day": {
+        "type": "Object"
+      }
+    }
+  },
+  "scheduled_dayAmount": "Día {day} · {amount}",
+  "@scheduled_dayAmount": {
+    "placeholders": {
+      "day": {
+        "type": "Object"
+      },
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "scheduled_dayHelper": "Día del mes en que se espera el movimiento",
+  "scheduled_dayLabel": "Día",
+  "scheduled_dayRangeError": "Ingresa un día entre 1 y 31.",
+  "scheduled_deactivate": "Desactivar",
+  "scheduled_deactivated": "Programado desactivado.",
+  "scheduled_deleteMessage": "Se quitará de los pendientes. Los movimientos ya registrados se conservarán.",
+  "scheduled_deleteTitle": "Eliminar \"{name}\"",
+  "@scheduled_deleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "scheduled_deleted": "Programado eliminado.",
+  "scheduled_descriptionHint": "Por defecto: {name}",
+  "@scheduled_descriptionHint": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "scheduled_descriptionOptional": "Descripción (opcional)",
+  "scheduled_editTitle": "Editar programado",
+  "scheduled_emptyFixedExpenses": "Sin gastos fijos programados",
+  "scheduled_emptyHint": "Toca \"Nuevo\" para agregar uno.",
+  "scheduled_emptyIncome": "Sin ingresos programados",
+  "scheduled_emptyInstallments": "Sin compras en cuotas",
+  "scheduled_inactive": "Inactivo",
+  "scheduled_incomeRegistered": "Ingreso registrado: {name}.",
+  "@scheduled_incomeRegistered": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "scheduled_installmentDetail": "{paid}/{total} cuotas · {amount} c/u",
+  "@scheduled_installmentDetail": {
+    "placeholders": {
+      "paid": {
+        "type": "Object"
+      },
+      "total": {
+        "type": "Object"
+      },
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "scheduled_installmentOf": "Cuota {current} de {total}",
+  "@scheduled_installmentOf": {
+    "placeholders": {
+      "current": {
+        "type": "Object"
+      },
+      "total": {
+        "type": "Object"
+      }
+    }
+  },
+  "scheduled_installmentPaid": "Cuota {number} pagada: {name}.",
+  "@scheduled_installmentPaid": {
+    "placeholders": {
+      "number": {
+        "type": "Object"
+      },
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "scheduled_installmentsCount": "{count, plural, =1{1 cuota} other{{count} cuotas}}",
+  "@scheduled_installmentsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scheduled_invalidAmount": "Ingresa un monto válido mayor que cero.",
+  "scheduled_invalidDay": "El día debe estar entre 1 y 31.",
+  "scheduled_invalidInstallments": "Ingresa un total de cuotas mayor que cero.",
+  "scheduled_monthSkipped": "Mes omitido: {name}.",
+  "@scheduled_monthSkipped": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "scheduled_nameHint": "Ej. Sueldo, Internet, Nevera...",
+  "scheduled_nameRequired": "Ingresa un nombre.",
+  "scheduled_new": "Nuevo",
+  "scheduled_newFixedExpenseTitle": "Nuevo gasto fijo",
+  "scheduled_newIncomeTitle": "Nuevo ingreso programado",
+  "scheduled_newInstallmentTitle": "Nueva compra en cuotas",
+  "scheduled_noAccount": "Sin cuenta",
+  "scheduled_noActiveInstallments": "Sin cuotas activas",
+  "scheduled_noCategory": "Sin categoría",
+  "scheduled_noPending": "Sin pendientes este mes",
+  "scheduled_overdue": "vencido",
+  "scheduled_payInstallment": "Pagar cuota {number}",
+  "@scheduled_payInstallment": {
+    "placeholders": {
+      "number": {
+        "type": "Object"
+      }
+    }
+  },
+  "scheduled_paymentRegistered": "Pago registrado: {name}.",
+  "@scheduled_paymentRegistered": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "scheduled_pendingExpenseDetail": "Día {day} · Gasto fijo · {amount}",
+  "@scheduled_pendingExpenseDetail": {
+    "placeholders": {
+      "day": {
+        "type": "Object"
+      },
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "scheduled_pendingIncomeDetail": "Día {day} · Ingreso · {amount}",
+  "@scheduled_pendingIncomeDetail": {
+    "placeholders": {
+      "day": {
+        "type": "Object"
+      },
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "scheduled_pendingThisMonth": "Pendientes del mes",
+  "scheduled_perUnitAmount": "{amount} c/u",
+  "@scheduled_perUnitAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "scheduled_remainingAmount": "Faltan {amount}",
+  "@scheduled_remainingAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "scheduled_saveError": "No se pudo guardar el programado. Inténtalo de nuevo.",
+  "scheduled_skipExpenseConfirm": "¿No se pagó \"{name}\" este mes? Se marcará el período como omitido sin afectar tu saldo.",
+  "@scheduled_skipExpenseConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "scheduled_skipExpenseHint": "no se pagó este mes",
+  "scheduled_skipIncomeConfirm": "¿No se recibió \"{name}\" este mes? Se marcará el período como omitido sin afectar tu saldo.",
+  "@scheduled_skipIncomeConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "scheduled_skipIncomeHint": "no se recibió este mes",
+  "scheduled_skipThisMonth": "Saltar este mes",
+  "scheduled_startDate": "Fecha de inicio",
+  "scheduled_tabFixedExpenses": "Fijos",
+  "scheduled_tabIncome": "Ingresos",
+  "scheduled_tabInstallments": "Cuotas",
+  "scheduled_title": "Programados",
+  "scheduled_totalInstallmentsHint": "Ej. 12",
+  "scheduled_totalInstallmentsLabel": "Total de cuotas",
+  "scheduled_undo": "Deshacer",
+  "scheduled_updated": "Programado actualizado.",
+  "shipments_address": "Dirección",
+  "shipments_associatedSale": "Venta asociada",
+  "shipments_carrier": "Transportista",
+  "shipments_carrierHint": "Ej. MRW, Zoom, DHL",
+  "shipments_cost": "Costo del envío",
+  "shipments_costInfo": "El costo de envío es informativo. Si querés registrarlo como gasto, agregalo manualmente en Movimientos.",
+  "shipments_created": "Envío creado",
+  "shipments_deleteAction": "Borrar",
+  "shipments_deleteConfirm": "¿Borrar el envío de {carrier} para \"{recipient}\"?",
+  "@shipments_deleteConfirm": {
+    "placeholders": {
+      "carrier": {
+        "type": "Object"
+      },
+      "recipient": {
+        "type": "Object"
+      }
+    }
+  },
+  "shipments_deleteTitle": "Borrar envío",
+  "shipments_deleted": "Envío borrado.",
+  "shipments_emptyFilteredHint": "Prueba con otro filtro o búsqueda.",
+  "shipments_emptyHint": "Toca \"Nuevo envío\" para registrar el primero.",
+  "shipments_emptyTitle": "Aún no hay envíos",
+  "shipments_errorAddress": "Ingresa la dirección de entrega.",
+  "shipments_errorCarrier": "Ingresa el transportista.",
+  "shipments_errorInvalidCost": "Ingresa un costo de envío válido.",
+  "shipments_errorNegativeCost": "El costo del envío no puede ser negativo.",
+  "shipments_errorRecipient": "Ingresa el nombre del destinatario.",
+  "shipments_errorSave": "No se pudo guardar el envío.",
+  "shipments_estimatedDate": "Fecha estimada: {date}",
+  "@shipments_estimatedDate": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "shipments_estimatedDateOptional": "Fecha estimada de entrega (opcional)",
+  "shipments_estimatedOn": "Est: {date}",
+  "@shipments_estimatedOn": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "shipments_filterAll": "Todos",
+  "shipments_filterDelivered": "Entregados",
+  "shipments_filterFailed": "Fallidos",
+  "shipments_filterInTransit": "En tránsito",
+  "shipments_filterPending": "Pendientes",
+  "shipments_isPaid": "¿Pagado?",
+  "shipments_linkedToSale": "Asociado a venta",
+  "shipments_monthApr": "abr",
+  "shipments_monthAug": "ago",
+  "shipments_monthDec": "dic",
+  "shipments_monthFeb": "feb",
+  "shipments_monthJan": "ene",
+  "shipments_monthJul": "jul",
+  "shipments_monthJun": "jun",
+  "shipments_monthMar": "mar",
+  "shipments_monthMay": "may",
+  "shipments_monthNov": "nov",
+  "shipments_monthOct": "oct",
+  "shipments_monthSep": "sep",
+  "shipments_new": "Nuevo envío",
+  "shipments_noAssociatedSale": "Sin venta asociada",
+  "shipments_noCustomer": "Sin cliente",
+  "shipments_other": "Otro.",
+  "shipments_paid": "Pagado",
+  "shipments_recipientName": "Nombre del destinatario",
+  "shipments_removeDate": "Quitar fecha",
+  "shipments_saleOption": "Venta {day} {month}",
+  "@shipments_saleOption": {
+    "placeholders": {
+      "day": {
+        "type": "Object"
+      },
+      "month": {
+        "type": "Object"
+      }
+    }
+  },
+  "shipments_searchHint": "Tracking, transportista o destinatario",
+  "shipments_searchLabel": "Buscar envío",
+  "shipments_shippedOn": "Enviado: {date}",
+  "@shipments_shippedOn": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "shipments_statusDelivered": "Entregado",
+  "shipments_statusFailed": "Fallido",
+  "shipments_statusInTransit": "En tránsito",
+  "shipments_statusPending": "Pendiente",
+  "shipments_statusPickedUp": "Recogido",
+  "shipments_statusReturned": "Devuelto",
+  "shipments_title": "Envíos",
+  "shipments_trackingHint": "Ej. ABC123",
+  "shipments_trackingNumber": "Número de seguimiento",
+  "shipments_undo": "Deshacer",
+  "shipments_unpaid": "Pendiente",
+  "navHome": "Inicio",
+  "navSettings": "Ajustes",
+  "commonProfileLockedShare": "Debes desbloquear un perfil para compartir el resumen.",
+  "commonNote": "Nota",
+  "commonUndo": "Deshacer",
+  "commonRegistering": "Registrando...",
+  "commonProduct": "Producto",
+  "commonNoteOptional": "Nota (opcional)",
+  "commonTryAgain": "Intenta de nuevo.",
+  "customers_title": "Clientes",
+  "customers_deleteTitle": "Borrar cliente",
+  "customers_deleteMessage": "¿Borrar a \"{name}\"?",
+  "@customers_deleteMessage": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "customers_deleteAction": "Borrar",
+  "customers_deleted": "Cliente borrado.",
+  "customers_activate": "Activar",
+  "customers_deactivate": "Desactivar",
+  "customers_activated": "Cliente activado.",
+  "customers_deactivated": "Cliente desactivado.",
+  "customers_searchLabel": "Buscar cliente",
+  "customers_searchHint": "Nombre, teléfono o email",
+  "customers_emptyTitle": "Aún no hay clientes",
+  "customers_emptySubtitle": "Toca \"Nuevo cliente\" para agregar el primero.",
+  "customers_emptySearchSubtitle": "Prueba con otro término de búsqueda.",
+  "customers_inactive": "Inactivo",
+  "customers_saveError": "No se pudo guardar el cliente.",
+  "customers_editTitle": "Editar cliente",
+  "customers_nameRequired": "Ingresa un nombre para el cliente.",
+  "customers_phone": "Teléfono",
+  "customers_email": "Email",
+  "customers_emailInvalid": "Ingresa un email válido.",
+  "customers_active": "Activo",
+  "debtDetail_paymentRegistered": "Pago registrado.",
+  "debtDetail_deletePaymentTitle": "Eliminar pago",
+  "debtDetail_deletePaymentConfirm": "¿Eliminar este pago de la deuda?",
+  "debtDetail_paymentDeleted": "Pago eliminado.",
+  "debtDetail_notFound": "Deuda no encontrada.",
+  "debtDetail_editTooltip": "Editar deuda",
+  "debtDetail_registerPayment": "Registrar pago",
+  "debtDetail_paymentsTitle": "Pagos registrados",
+  "debtDetail_paymentsLoadError": "No se pudieron cargar los pagos.",
+  "debtDetail_noPaymentsTitle": "Sin pagos registrados",
+  "debtDetail_noPaymentsSubtitle": "Registra tu primer pago para reducir la deuda.",
+  "debtDetail_progressTitle": "Avance de la deuda",
+  "debtDetail_noBalance": "Sin saldo pendiente",
+  "debtDetail_dueDateLabel": "Vencimiento",
+  "debtDetail_dueDateStatus": "{date} · {status}",
+  "@debtDetail_dueDateStatus": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "status": {
+        "type": "Object"
+      }
+    }
+  },
+  "debtDetail_paymentFallback": "Pago",
+  "debtDetail_paymentLinked": "{date} · Movimiento vinculado",
+  "@debtDetail_paymentLinked": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "debtDetail_deletePaymentTooltip": "Eliminar pago",
+  "debtForm_invalidAmount": "Ingresa un monto principal válido.",
+  "debtForm_saveError": "No se pudo guardar la deuda.",
+  "debtForm_newTitle": "Nueva deuda",
+  "debtForm_editTitle": "Editar deuda",
+  "debtForm_counterparty": "Contraparte",
+  "debtForm_counterpartyHint": "Ej. Juan Pérez o banco",
+  "debtForm_counterpartyRequired": "Ingresa un nombre para la deuda.",
+  "debtForm_principalLabel": "Monto principal",
+  "debtForm_dueDateLabel": "Fecha de vencimiento",
+  "debtForm_noDueDate": "Sin vencimiento",
+  "debtForm_pickDate": "Elegir fecha",
+  "debtForm_removeDueDate": "Quitar vencimiento",
+  "debtForm_notesOptional": "Notas (opcional)",
+  "debtForm_active": "Deuda activa",
+  "debtForm_activeHelper": "Las deudas inactivas no se muestran en el resumen",
+  "debtPayment_invalidAmount": "Ingresa un monto válido.",
+  "debtPayment_saveError": "No se pudo registrar el pago.",
+  "debtPayment_newTitle": "Nuevo pago",
+  "debtPayment_amountLabel": "Monto del pago",
+  "debtPayment_linkLabel": "Vincular a un movimiento (opcional)",
+  "debtPayment_noLink": "Sin movimiento vinculado",
+  "debtPayment_saveButton": "Guardar pago",
+  "debts_title": "Deudas y préstamos",
+  "debts_new": "Nueva deuda",
+  "debts_deleteTitle": "Borrar deuda",
+  "debts_deleteConfirm": "¿Borrar la deuda con \"{name}\"? Sus pagos dejarán de mostrarse.",
+  "@debts_deleteConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "debts_deleteAction": "Borrar",
+  "debts_deleted": "Deuda borrada.",
+  "debts_settled": "Deuda saldada",
+  "debts_activeStatus": "Deuda activa",
+  "debts_inactiveStatus": "Deuda inactiva",
+  "debts_deactivate": "Desactivar",
+  "debts_activate": "Activar",
+  "debts_deactivated": "Deuda desactivada.",
+  "debts_activated": "Deuda activada.",
+  "debts_filterAll": "Todas",
+  "debts_owedToMe": "Me deben",
+  "debts_iOwe": "Debo",
+  "debts_emptyTitle": "Aún no tienes deudas registradas",
+  "debts_emptySubtitle": "Registra lo que te deben o lo que debes para llevar el control.",
+  "debts_emptyFiltered": "No hay deudas en esta categoría",
+  "debts_summaryTitle": "Resumen de deudas",
+  "debts_summaryCounts": "{active, plural, =1{1 deuda activa} other{{active} deudas activas}} · {overdue, plural, =1{1 vencida} other{{overdue} vencidas}}",
+  "@debts_summaryCounts": {
+    "placeholders": {
+      "active": {
+        "type": "int"
+      },
+      "overdue": {
+        "type": "int"
+      }
+    }
+  },
+  "debts_inactiveChip": "Inactiva",
+  "debts_paidChip": "Pagada",
+  "debts_overdueChip": "Vencida",
+  "debts_paidOfTotal": "Pagado {paid} / {total}",
+  "@debts_paidOfTotal": {
+    "placeholders": {
+      "paid": {
+        "type": "Object"
+      },
+      "total": {
+        "type": "Object"
+      }
+    }
+  },
+  "debts_remaining": "Falta {amount}",
+  "@debts_remaining": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "debts_dueDate": "Vencimiento: {date}",
+  "@debts_dueDate": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "debts_dueDateWithStatus": "Vencimiento: {date} · {status}",
+  "@debts_dueDateWithStatus": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "status": {
+        "type": "Object"
+      }
+    }
+  },
+  "debts_daysRemaining": "{days, plural, =0{Vence hoy} =1{Queda 1 día} other{Quedan {days} días}}",
+  "@debts_daysRemaining": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "home_business": "Negocio",
+  "home_monthSales": "Ventas: {count} · {amount}",
+  "@home_monthSales": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      },
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "home_monthPurchases": "Compras: {count} · {amount}",
+  "@home_monthPurchases": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      },
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "home_pendingShipments": "Envíos pendientes: {count}",
+  "@home_pendingShipments": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "home_productsActive": "{count} productos activos",
+  "@home_productsActive": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "home_lowStock": "{count} con bajo stock",
+  "@home_lowStock": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "home_savingsEmptyHint": "Crea metas para alcanzar tus objetivos",
+  "home_andMore": "y {count} más",
+  "@home_andMore": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "home_debtsHint": "Registra lo que te deben o lo que debes",
+  "home_activeDebts": "{count, plural, =1{1 deuda activa} other{{count} deudas activas}}",
+  "@home_activeDebts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "home_overdueDebts": "{count, plural, =1{1 vencida} other{{count} vencidas}}",
+  "@home_overdueDebts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "home_remainingMoney": "Dinero restante",
+  "home_equivalent": "Equivalente: {amount}",
+  "@home_equivalent": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "home_expectedIncome": "Ingresos esp.",
+  "home_pendingFixed": "Fijos pend.",
+  "home_spent": "Gastado",
+  "home_inAccounts": "En cuentas",
+  "home_categoryBudgets": "Presupuestos por categoría",
+  "home_budgetItem": "{spent} / {budget} ({percent}%)",
+  "@home_budgetItem": {
+    "placeholders": {
+      "spent": {
+        "type": "Object"
+      },
+      "budget": {
+        "type": "Object"
+      },
+      "percent": {
+        "type": "Object"
+      }
+    }
+  },
+  "home_latestTransactions": "Últimos movimientos",
+  "home_viewAll": "Ver todos",
+  "home_noTransactionsTitle": "Aún no tienes movimientos registrados",
+  "home_noTransactionsSubtitle": "Toca \"Nuevo gasto\" para agregar el primero.",
+  "home_lockProfile": "Bloquear perfil",
+  "saleDetail_locked": "Debes desbloquear un perfil para ver la venta.",
+  "saleDetail_notFound": "La venta seleccionada no existe.",
+  "saleDetail_loadError": "No se pudo cargar la venta.",
+  "saleDetail_deleteError": "No se pudo borrar la venta.",
+  "saleDetail_title": "Detalle de venta",
+  "saleDetail_bank": "Banco",
+  "saleDetail_createShipment": "Crear envío para esta venta",
+  "saleDetail_noShipments": "Sin envíos para esta venta",
+  "savingsDetail_withdrawalRegistered": "Retiro registrado.",
+  "savingsDetail_contributionRegistered": "Aporte registrado.",
+  "savingsDetail_deleteMovementTitle": "Eliminar movimiento",
+  "savingsDetail_deleteWithdrawalConfirm": "¿Eliminar este retiro de la meta?",
+  "savingsDetail_deleteContributionConfirm": "¿Eliminar este aporte de la meta?",
+  "savingsDetail_movementDeleted": "Movimiento eliminado.",
+  "savingsDetail_notFound": "Meta de ahorro no encontrada.",
+  "savingsDetail_editTooltip": "Editar meta",
+  "savingsDetail_deleteAction": "Borrar meta",
+  "savingsDetail_contribute": "Aportar",
+  "savingsDetail_withdraw": "Retirar",
+  "savingsDetail_contributionsTitle": "Aportes y retiros",
+  "savingsDetail_loadError": "No se pudieron cargar los movimientos.",
+  "savingsDetail_tryAgain": "Intenta de nuevo.",
+  "savingsDetail_emptyTitle": "Sin aportes registrados",
+  "savingsDetail_emptySubtitle": "Registra tu primer aporte para avanzar hacia la meta.",
+  "savingsDetail_progressTitle": "Avance de la meta",
+  "savingsDetail_goalReached": "Objetivo alcanzado",
+  "savingsDetail_deadlineValue": "{date} · {status}",
+  "@savingsDetail_deadlineValue": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "status": {
+        "type": "Object"
+      }
+    }
+  },
+  "savingsDetail_progressSummary": "{percent}% · {status}",
+  "@savingsDetail_progressSummary": {
+    "placeholders": {
+      "percent": {
+        "type": "Object"
+      },
+      "status": {
+        "type": "Object"
+      }
+    }
+  },
+  "savingsDetail_account": "Cuenta",
+  "savingsDetail_title": "Meta de ahorro",
+  "savingsSheet_invalidAmount": "Ingresa un monto válido.",
+  "savingsSheet_saveError": "No se pudo registrar el movimiento.",
+  "savingsSheet_newWithdrawal": "Nuevo retiro",
+  "savingsSheet_newContribution": "Nuevo aporte",
+  "savingsSheet_withdrawal": "Retiro",
+  "savingsSheet_contribution": "Aporte",
+  "savingsSheet_amountWithdraw": "Monto a retirar",
+  "savingsSheet_amountContribution": "Monto del aporte",
+  "savingsSheet_registerWithdrawal": "Registrar retiro",
+  "savingsSheet_registerContribution": "Registrar aporte",
+  "settings_desbloqueoBiometricoActivado": "Desbloqueo biométrico activado.",
+  "settings_desbloqueoBiometricoDesactivado": "Desbloqueo biométrico desactivado.",
+  "settings_cancelar": "Cancelar",
+  "settings_eliminar": "Eliminar",
+  "settings_debesDesbloquearUnPerfilParaExportarTusDatos": "Debes desbloquear un perfil para exportar tus datos.",
+  "settings_copiaDeSeguridadArca": "Copia de seguridad Arca",
+  "settings_archivoFinanzasListoParaCompartir": "Archivo .finanzas listo para compartir.",
+  "settings_noSePudoExportarElArchivoFinanzas": "No se pudo exportar el archivo .finanzas.",
+  "settings_noSePudoLeerElArchivoSeleccionado": "No se pudo leer el archivo seleccionado.",
+  "settings_importarFinanzas": "Importar .finanzas",
+  "settings_estoFusionaraLosDatosDelArchivoConLosActuales": "Esto fusionará los datos del archivo con los actuales. ",
+  "settings_lasEntradasMasRecientesDelArchivoSobreescribiran": "Las entradas más recientes del archivo sobreescribirán las tuyas ",
+  "settings_porUuidContinuar": "por UUID. ¿Continuar?",
+  "settings_importar": "Importar",
+  "settings_debesDesbloquearUnPerfilParaImportarDatos": "Debes desbloquear un perfil para importar datos.",
+  "settings_importacionCompletada": "Importación completada",
+  "settings_noSePudoImportarElArchivoFinanzas": "No se pudo importar el archivo .finanzas.",
+  "settings_finanzasEnExcel": "Finanzas en Excel",
+  "settings_archivoExcelListoParaCompartir": "Archivo Excel listo para compartir.",
+  "settings_noSePudoCompartirElArchivoExcel": "No se pudo compartir el archivo Excel.",
+  "settings_movimientosEnCsv": "Movimientos en CSV",
+  "settings_archivoCsvListoParaCompartir": "Archivo CSV listo para compartir.",
+  "settings_noSePudoCompartirElArchivoCsv": "No se pudo compartir el archivo CSV.",
+  "settings_creaAlMenosUnaCuentaActivaAntesDeImportarUnCsv": "Crea al menos una cuenta activa antes de importar un CSV.",
+  "settings_importacionCsvCompletada": "Importación CSV completada",
+  "settings_noSePudoImportarElArchivoCsv": "No se pudo importar el archivo CSV.",
+  "settings_cuentaCreada": "Cuenta creada.",
+  "settings_cuentaActualizada": "Cuenta actualizada.",
+  "settings_reconciliarCuenta": "Reconciliar cuenta",
+  "settings_saldoReal": "Saldo real",
+  "settings_ej15000": "Ej. 150.00",
+  "settings_cuentaReconciliada": "Cuenta reconciliada.",
+  "settings_ingresaCuantosEurEquivalenA1Usd": "Ingresa cuántos EUR equivalen a 1 USD.",
+  "settings_unidadesPor1Usd": "Unidades por 1 USD",
+  "settings_ej092": "Ej. 0.92",
+  "settings_ej3650": "Ej. 36.50",
+  "settings_guardar": "Guardar",
+  "settings_tasasActualizadas": "Tasas actualizadas.",
+  "settings_noSePudieronActualizarLasTasas": "No se pudieron actualizar las tasas.",
+  "settings_losMovimientosHistoricosSeConservaranSinCuentaAs": "Los movimientos históricos se conservarán sin cuenta asociada.",
+  "settings_cuentaEliminada": "Cuenta eliminada.",
+  "settings_categoriaCreada": "Categoría creada.",
+  "settings_categoriaActualizada": "Categoría actualizada.",
+  "settings_lasSubcategoriasPasaranASerPrincipalesYLosMovimi": "Las subcategorías pasarán a ser principales y los movimientos quedarán sin categoría.",
+  "settings_categoriaEliminada": "Categoría eliminada.",
+  "settings_plantillaCreada": "Plantilla creada.",
+  "settings_plantillaActualizada": "Plantilla actualizada.",
+  "settings_estaAccionNoEliminaLosMovimientosYaRegistrados": "Esta acción no elimina los movimientos ya registrados.",
+  "settings_plantillaEliminada": "Plantilla eliminada.",
+  "settings_ingresaUnPresupuestoValidoMayorQueCero": "Ingresa un presupuesto válido mayor que cero.",
+  "settings_alertasInteligentesActivadas": "Alertas inteligentes activadas.",
+  "settings_alertasInteligentesDesactivadas": "Alertas inteligentes desactivadas.",
+  "settings_noSeConcedioElPermisoDeNotificacionesActivaloEnL": "No se concedió el permiso de notificaciones. Actívalo en los ajustes del sistema.",
+  "settings_notificacionesDeVencimientoActivadas": "Notificaciones de vencimiento activadas.",
+  "settings_notificacionesDeVencimientoDesactivadas": "Notificaciones de vencimiento desactivadas.",
+  "settings_noSePudoActualizarLaPreferenciaDeNotificaciones": "No se pudo actualizar la preferencia de notificaciones.",
+  "settings_datosDelNegocio": "Datos del negocio",
+  "settings_nombreComercial": "Nombre comercial",
+  "settings_datosDelNegocioActualizados": "Datos del negocio actualizados.",
+  "settings_codigoDeRecuperacion": "Código de recuperación",
+  "settings_codigoCopiadoAlPortapapeles": "Código copiado al portapapeles.",
+  "settings_cerrar": "Cerrar",
+  "settings_ajustes": "Ajustes",
+  "settings_perfilActivo": "Perfil activo",
+  "settings_sesionDesbloqueada": "Sesión desbloqueada",
+  "settings_verRecuperacion": "Ver recuperación",
+  "settings_bloquearPerfil": "Bloquear perfil",
+  "settings_negocio": "Negocio",
+  "settings_tipoEmpresa": "Tipo: Empresa",
+  "settings_sinNombreComercialNiRifNit": "Sin nombre comercial ni RIF/NIT",
+  "settings_gestionaLosClientesDeTuNegocio": "Gestiona los clientes de tu negocio",
+  "settings_registraVentasYConsultaTuHistorial": "Registra ventas y consulta tu historial",
+  "settings_gestionaLosProveedoresDeTuNegocio": "Gestiona los proveedores de tu negocio",
+  "settings_registraComprasYConsultaTuHistorial": "Registra compras y consulta tu historial",
+  "settings_envios": "Envíos",
+  "settings_gestionaEnviosYSuEstadoDeEntrega": "Gestiona envíos y su estado de entrega",
+  "settings_reportesDeNegocio": "Reportes de negocio",
+  "settings_utilidadProductosTopMargenesYClientes": "Utilidad, productos top, márgenes y clientes",
+  "settings_cuentasYBancos": "Cuentas y bancos",
+  "settings_agregar": "Agregar",
+  "settings_sinCuentasRegistradas": "Sin cuentas registradas",
+  "settings_editarCuenta": "Editar cuenta",
+  "settings_eliminarCuenta": "Eliminar cuenta",
+  "settings_categorias": "Categorías",
+  "settings_gastos": "Gastos",
+  "settings_ingresos": "Ingresos",
+  "settings_sinCategoriasEnEstaSeccion": "Sin categorías en esta sección",
+  "settings_plantillas": "Plantillas",
+  "settings_sinPlantillasGuardadas": "Sin plantillas guardadas",
+  "settings_creaPlantillasAquiOAlRegistrarUnMovimiento": "Crea plantillas aquí o al registrar un movimiento.",
+  "settings_montoLibre": "Monto libre",
+  "settings_editarPlantilla": "Editar plantilla",
+  "settings_eliminarPlantilla": "Eliminar plantilla",
+  "settings_presupuestosMensuales": "Presupuestos mensuales",
+  "settings_sinCategoriasDeGasto": "Sin categorías de gasto",
+  "settings_alertasYNotificaciones": "Alertas y notificaciones",
+  "settings_alertasInteligentes": "Alertas inteligentes",
+  "settings_avisosDeAumentoDeGastoYPresupuestosExcedidos": "Avisos de aumento de gasto y presupuestos excedidos",
+  "settings_notificacionesDeVencimiento": "Notificaciones de vencimiento",
+  "settings_recordatoriosElDiaProgramadoALas900": "Recordatorios el día programado a las 9:00",
+  "settings_desbloqueoBiometrico": "Desbloqueo biométrico",
+  "settings_noDisponibleEnEsteDispositivo": "No disponible en este dispositivo",
+  "settings_usaTuHuellaOFaceIdParaDesbloquear": "Usa tu huella o Face ID para desbloquear",
+  "settings_desbloqueaTuPerfilConHuellaOFaceId": "Desbloquea tu perfil con huella o Face ID",
+  "settings_monedaYTasas": "Moneda y tasas",
+  "settings_monedaPreferida": "Moneda preferida",
+  "settings_bolivarVes": "Bolívar (VES)",
+  "settings_euroEur": "Euro (EUR)",
+  "settings_tasasDelBcv1UsdTasa": "Tasas del BCV (1 USD = tasa)",
+  "settings_actualizarBcv": "Actualizar BCV",
+  "settings_datosYSincronizacion": "Datos y sincronización",
+  "settings_exportarFinanzas": "Exportar .finanzas",
+  "settings_copiaCifradaDeTodasTusCuentasCategoriasYMovimien": "Copia cifrada de todas tus cuentas, categorías y movimientos",
+  "settings_fusionaLosDatosDelArchivoConLosActualesPorUuid": "Fusiona los datos del archivo con los actuales por UUID",
+  "settings_enviarPorLan": "Enviar por LAN",
+  "settings_transfiereTusDatosAOtroDispositivoEnLaMismaWifi": "Transfiere tus datos a otro dispositivo en la misma WiFi",
+  "settings_recibirPorLan": "Recibir por LAN",
+  "settings_muestraUnCodigoQrParaRecibirDatosDeOtroDispositi": "Muestra un código QR para recibir datos de otro dispositivo",
+  "settings_exportarExcelXlsx": "Exportar Excel (.xlsx)",
+  "settings_movimientosResumenPorBancoPorCategoriaYMensual": "Movimientos, resumen por banco, por categoría y mensual",
+  "settings_exportarCsv": "Exportar CSV",
+  "settings_listaDeMovimientosCompatibleConHojasDeCalculo": "Lista de movimientos compatible con hojas de cálculo",
+  "settings_importarCsv": "Importar CSV",
+  "settings_creaMovimientosDesdeUnCsvEnLaCuentaQueElijas": "Crea movimientos desde un CSV en la cuenta que elijas",
+  "settings_ahorro": "Ahorro",
+  "settings_metasDeAhorro": "Metas de ahorro",
+  "settings_ahorraParaTusObjetivosYSigueTuAvance": "Ahorra para tus objetivos y sigue tu avance",
+  "settings_deudas": "Deudas",
+  "settings_deudasYPrestamos": "Deudas y préstamos",
+  "settings_controlaLoQueTeDebenYLoQueDebes": "Controla lo que te deben y lo que debes",
+  "settings_seleccionaLaCuentaDondeSeCrearanLosMovimientosDe": "Selecciona la cuenta donde se crearán los movimientos del CSV. ",
+  "settings_laMonedaDelArchivoSeIgnoraYSeUsaLaDeLaCuenta": "La moneda del archivo se ignora y se usa la de la cuenta.",
+  "settings_cuentaDestino": "Cuenta destino",
+  "settings_manual": "Manual",
+  "settings_sinTasaConfigurada": "Sin tasa configurada",
+  "settings_agregarSubcategoria": "Agregar subcategoría",
+  "settings_editarCategoria": "Editar categoría",
+  "settings_eliminarCategoria": "Eliminar categoría",
+  "settings_guardarPresupuesto": "Guardar presupuesto",
+  "settings_quitarPresupuesto": "Quitar presupuesto",
+  "settings_nuevaCuenta": "Nueva cuenta",
+  "settings_nombre": "Nombre",
+  "settings_ejEfectivoBanescoMercantil": "Ej. Efectivo, Banesco, Mercantil",
+  "settings_ingresaUnNombre": "Ingresa un nombre.",
+  "settings_moneda": "Moneda",
+  "settings_vesBs": "VES (Bs.)",
+  "settings_eur": "EUR (€)",
+  "settings_saldoInicial": "Saldo inicial",
+  "settings_cuentaActiva": "Cuenta activa",
+  "settings_nuevaSubcategoria": "Nueva subcategoría",
+  "settings_nuevaCategoria": "Nueva categoría",
+  "settings_ejRestaurantes": "Ej. Restaurantes",
+  "settings_categoriaPadreOpcional": "Categoría padre (opcional)",
+  "settings_ningunaCategoriaPrincipal": "Ninguna (categoría principal)",
+  "settings_presupuestoMensualOpcional": "Presupuesto mensual (opcional)",
+  "settings_ej20000": "Ej. 200.00",
+  "settings_ingresaUnMontoValidoMayorACero": "Ingresa un monto válido mayor a cero.",
+  "settings_icono": "Ícono",
+  "settings_nuevaPlantilla": "Nueva plantilla",
+  "settings_nombreDeLaPlantilla": "Nombre de la plantilla",
+  "settings_ejCafePasaje": "Ej. Café, Pasaje",
+  "settings_montoSugeridoOpcional": "Monto sugerido (opcional)",
+  "settings_ej350": "Ej. 3.50",
+  "settings_cuentaOpcional": "Cuenta (opcional)",
+  "settings_sinCuentaFija": "Sin cuenta fija",
+  "settings_categoriaOpcional": "Categoría (opcional)",
+  "settings_sinCategoria": "Sin categoría",
+  "settings_descripcionPrellenadaOpcional": "Descripción prellenada (opcional)",
+  "settings_notaOpcional": "Nota (opcional)",
+  "settings_gastoHormiga": "Gasto hormiga",
+  "settings_importMergeConfirm": "Esto fusionará los datos del archivo con los actuales. Las entradas más recientes del archivo sobreescribirán las tuyas por UUID. ¿Continuar?",
+  "settings_importSummary": "{inserted} nuevas, {updated} actualizadas, {skipped} saltadas.",
+  "settings_importWarnings": "{summary}\n\nAvisos:\n{errors}",
+  "settings_exportedAt": "Copia exportada en: {path}",
+  "settings_backupShareText": "Copia cifrada de Arca ({fileName})",
+  "settings_excelShareText": "Exportación Excel de Arca ({fileName})",
+  "settings_csvShareText": "Exportación CSV de Arca ({fileName})",
+  "settings_reconcileMessage": "{name}: saldo calculado {amount}",
+  "settings_manualRateTitle": "Tasa manual {currency}",
+  "settings_manualRatePrompt": "Ingresa cuántos {currency} equivalen a 1 USD.",
+  "settings_manualRateSaved": "Tasa manual de {currency} guardada.",
+  "settings_preferredCurrencyChanged": "Moneda preferida: {currency}.",
+  "settings_deleteBankTitle": "Eliminar cuenta \"{name}\"",
+  "settings_deleteCategoryTitle": "Eliminar \"{name}\"",
+  "settings_deleteTemplateTitle": "Eliminar plantilla \"{name}\"",
+  "settings_budgetRemoved": "Presupuesto eliminado de {name}.",
+  "settings_budgetUpdated": "Presupuesto actualizado para {name}.",
+  "settings_taxIdValue": "RIF/NIT: {value}",
+  "settings_bankBalance": "Saldo: {amount}",
+  "settings_conciliada": "Conciliada: {date}",
+  "settings_templateUsage": "{amount} · Usos: {count}",
+  "settings_currencySubtitle": "{name} ({code})",
+  "settings_currencyOption": "{code} ({symbol})",
+  "settings_rateUpdatedAt": "Actualizado: {date}",
+  "settings_rateLine": "1 USD = {rate} {currency}",
+  "settings_rateLineWithSource": "1 USD = {rate} {currency} · {source}",
+  "settings_editManualRateTitle": "Editar tasa manual de {currency}",
+  "settings_categoryBudgetValue": "Presupuesto: {amount}",
+  "settings_budgetDialogTitle": "Presupuesto: {name}",
+  "settings_csvBankPickerMessage": "Selecciona la cuenta donde se crearán los movimientos del CSV. La moneda del archivo se ignora y se usa la de la cuenta.",
+  "settings_reconciliar": "Reconciliar",
+  "settings_aceptar": "Aceptar",
+  "settings_avisos": "Avisos:",
+  "settings_inactiva": "Inactiva",
+  "settings_seguridad": "Seguridad",
+  "settings_programados": "Programados",
+  "settings_copiar": "Copiar",
+  "settings_definir": "Definir",
+  "settings_color": "Color",
+  "settings_usdOption": "USD ($)",
+  "settings_vesOption": "VES (Bs.)",
+  "settings_eurOption": "EUR (€)",
+  "settings_copOption": "COP (COL$)",
+  "@settings_importSummary": {
+    "placeholders": {
+      "inserted": {
+        "type": "Object"
+      },
+      "updated": {
+        "type": "Object"
+      },
+      "skipped": {
+        "type": "Object"
+      }
+    }
+  },
+  "@settings_importWarnings": {
+    "placeholders": {
+      "summary": {
+        "type": "Object"
+      },
+      "errors": {
+        "type": "Object"
+      }
+    }
+  },
+  "@settings_exportedAt": {
+    "placeholders": {
+      "path": {
+        "type": "Object"
+      }
+    }
+  },
+  "@settings_backupShareText": {
+    "placeholders": {
+      "fileName": {
+        "type": "Object"
+      }
+    }
+  },
+  "@settings_excelShareText": {
+    "placeholders": {
+      "fileName": {
+        "type": "Object"
+      }
+    }
+  },
+  "@settings_csvShareText": {
+    "placeholders": {
+      "fileName": {
+        "type": "Object"
+      }
+    }
+  },
+  "@settings_reconcileMessage": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      },
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "@settings_manualRateTitle": {
+    "placeholders": {
+      "currency": {
+        "type": "Object"
+      }
+    }
+  },
+  "@settings_manualRatePrompt": {
+    "placeholders": {
+      "currency": {
+        "type": "Object"
+      }
+    }
+  },
+  "@settings_manualRateSaved": {
+    "placeholders": {
+      "currency": {
+        "type": "Object"
+      }
+    }
+  },
+  "@settings_preferredCurrencyChanged": {
+    "placeholders": {
+      "currency": {
+        "type": "Object"
+      }
+    }
+  },
+  "@settings_deleteBankTitle": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "@settings_deleteCategoryTitle": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "@settings_deleteTemplateTitle": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "@settings_budgetRemoved": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "@settings_budgetUpdated": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "@settings_taxIdValue": {
+    "placeholders": {
+      "value": {
+        "type": "Object"
+      }
+    }
+  },
+  "@settings_bankBalance": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "@settings_conciliada": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "@settings_templateUsage": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      },
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "@settings_currencySubtitle": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      },
+      "code": {
+        "type": "Object"
+      }
+    }
+  },
+  "@settings_currencyOption": {
+    "placeholders": {
+      "code": {
+        "type": "Object"
+      },
+      "symbol": {
+        "type": "Object"
+      }
+    }
+  },
+  "@settings_rateUpdatedAt": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "@settings_rateLine": {
+    "placeholders": {
+      "rate": {
+        "type": "Object"
+      },
+      "currency": {
+        "type": "Object"
+      }
+    }
+  },
+  "@settings_rateLineWithSource": {
+    "placeholders": {
+      "rate": {
+        "type": "Object"
+      },
+      "currency": {
+        "type": "Object"
+      },
+      "source": {
+        "type": "Object"
+      }
+    }
+  },
+  "@settings_editManualRateTitle": {
+    "placeholders": {
+      "currency": {
+        "type": "Object"
+      }
+    }
+  },
+  "@settings_categoryBudgetValue": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "@settings_budgetDialogTitle": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "shipmentDetail_pickUp": "Recoger",
+  "shipmentDetail_locked": "Debes desbloquear un perfil para ver el envío.",
+  "shipmentDetail_notFound": "El envío seleccionado no existe.",
+  "shipmentDetail_loadError": "No se pudo cargar el envío.",
+  "shipmentDetail_changeStatus": "Cambiar estado a {status} ({action})",
+  "@shipmentDetail_changeStatus": {
+    "placeholders": {
+      "status": {
+        "type": "Object"
+      },
+      "action": {
+        "type": "Object"
+      }
+    }
+  },
+  "shipmentDetail_deleteConfirm": "¿Borrar este envío?",
+  "shipmentDetail_deleteError": "No se pudo borrar el envío.",
+  "shipmentDetail_title": "Detalle de envío",
+  "shipmentDetail_recipient": "Destinatario",
+  "shipmentDetail_dates": "Fechas",
+  "shipmentDetail_created": "Creado",
+  "shipmentDetail_shipped": "Enviado",
+  "shipmentDetail_estimated": "Estimado",
+  "shipmentDetail_cost": "Costo",
+  "shipmentDetail_markPending": "Marcar pendiente",
+  "shipmentDetail_markPaid": "Marcar pagado",
+  "shipmentDetail_viewSale": "Ver venta",
+  "shipmentDetail_history": "Historial",
+  "shipmentDetail_noTracking": "Sin número de seguimiento",
+  "shipmentDetail_tracking": "Tracking: {number}",
+  "@shipmentDetail_tracking": {
+    "placeholders": {
+      "number": {
+        "type": "Object"
+      }
+    }
+  },
+  "shipmentDetail_addNoteTitle": "Agregar nota (opcional)",
+  "stock_selectProduct": "Selecciona un producto.",
+  "stock_adjustNotZero": "El ajuste no puede ser cero.",
+  "stock_qtyPositiveError": "La cantidad debe ser mayor que cero.",
+  "stock_invalidUnitCost": "El costo unitario no es válido.",
+  "stock_movementRegistered": "Movimiento de inventario registrado.",
+  "stock_movementSaveError": "No se pudo registrar el movimiento.",
+  "stock_adjustQtyLabel": "Cantidad del ajuste (- o +)",
+  "stock_title": "Movimiento de stock",
+  "stock_adjust": "Ajuste",
+  "stock_enterNonZeroQty": "Ingresa una cantidad distinta de cero.",
+  "stock_enterPositiveQty": "Ingresa una cantidad mayor que cero.",
+  "sales_deleteAction": "Borrar",
+  "settings_reconciliacionSinAjuste": "Cuenta reconciliada sin ajustes.",
+  "settings_reconciliacionConAjuste": "Cuenta reconciliada. Ajuste registrado: {amount}",
+  "@settings_reconciliacionConAjuste": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "settings_csvSinFilas": "El CSV no contiene filas para importar.",
+  "settings_importarCsvConfirmacion": "Se importarán {count} filas al banco {bank}. Cada importación crea movimientos nuevos (no idempotente). ¿Continuar?",
+  "@settings_importarCsvConfirmacion": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      },
+      "bank": {
+        "type": "Object"
+      }
+    }
+  },
+  "home_sinTasa": "Sin tasa",
+  "home_sinTasaTooltip": "No hay tasa de cambio configurada para esta moneda.",
+  "common_add": "Agregar",
+  "common_edit": "Editar",
+  "common_delete": "Eliminar",
+  "common_close": "Cerrar",
+  "common_back": "Volver",
+  "common_more": "Más opciones",
+  "common_share": "Compartir",
+  "common_copy": "Copiar",
+  "common_refresh": "Actualizar",
+  "common_search": "Buscar",
+  "common_clear": "Limpiar",
+  "common_save": "Guardar",
+  "common_cancel": "Cancelar",
+  "a11y_edit_transaction": "Editar movimiento",
+  "a11y_delete_transaction": "Eliminar movimiento",
+  "a11y_duplicate_transaction": "Duplicar movimiento",
+  "a11y_open_bank_detail": "Abrir detalle de la cuenta",
+  "a11y_chart_label": "Gráfico: {title}. {summary}",
+  "@a11y_chart_label": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "summary": {
+        "type": "String"
+      }
+    }
+  },
+  "a11y_view_data": "Ver datos",
+  "a11y_data_table": "Datos del gráfico",
+  "a11y_menu": "Menú",
+  "a11y_close_dialog": "Cerrar diálogo",
+  "a11y_scroll_to_top": "Ir arriba",
+  "a11y_show_pin": "Mostrar PIN",
+  "a11y_hide_pin": "Ocultar PIN",
+  "a11y_color_option": "Seleccionar color",
+  "a11y_open_debt": "Abrir deuda con {name}",
+  "@a11y_open_debt": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "a11y_open_savings_goal": "Abrir meta de ahorro {name}",
+  "@a11y_open_savings_goal": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "a11y_select_date": "Seleccionar fecha"
+}

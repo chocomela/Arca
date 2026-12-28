@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - name: Instalar dependencias
+        run: flutter pub get
+      - name: Analizar
+        run: flutter analyze
+      - name: Tests unitarios y de widgets (sin integración)
+        run: flutter test --exclude-tags integration
+      - name: Tests de integración LAN (retry=2)
+        shell: bash
+        run: |
+          for attempt in 1 2 3; do
+            echo "Intento $attempt/3"
+            if flutter test --tags integration; then
+              exit 0
+            fi
+            echo "Fallo en intento $attempt; reintentando..."
+          done
+          exit 1
