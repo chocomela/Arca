@@ -30,7 +30,7 @@ migrate_working_dir/
 .flutter-plugins-dependencies
 .pub-cache/
 .pub/
-/build/
+build/
 /coverage/
 
 # Symbolication related
@@ -46,3 +46,29 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# ====== AGREGADO: Android / NDK / Gradle ======
+android/.gradle/
+android/local.properties
+android/key.properties
+android/app/.cxx/
+**/.cxx/
+*.jks
+*.keystore
+*.keystore.base64
+
+# ====== AGREGADO: Flutter ephemeral (symlinks de plugins) ======
+windows/flutter/ephemeral/
+linux/flutter/ephemeral/
+macos/Flutter/ephemeral/
+ios/Flutter/ephemeral/
+ios/Pods/
+ios/.symlinks/
+
+# ====== AGREGADO: Env / secrets ======
+.env
+.env.*
+!.env.example
+
+# ====== AGREGADO: Node (por si acaso) ======
+node_modules/
